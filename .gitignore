@@ -1,7 +1,12 @@
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
 venv/
-venvs/
-.env
-dist/
+.venv/
+
 build/
+dist/
+
+.env
